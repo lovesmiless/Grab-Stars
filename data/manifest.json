@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T15:25:29Z",
-  "config_version": 1,
+  "updated_at": "2026-12-25T20:57:53Z",
+  "config_version": 2,
   "ranking": {
     "rank_by": "stars",
     "trending_period": "day"
@@ -80,7 +80,7 @@
         "2026-12-25"
       ],
       "project_count": 1390,
-      "last_updated": "2026-12-25T15:25:29Z",
+      "last_updated": "2026-12-25T20:57:53Z",
       "size_bytes": 686063
     },
     "2026-11": {
@@ -108,12 +108,12 @@
     "date": "2026-12-25",
     "month": "2026-12",
     "count": 94,
-    "today_stars": 11009,
+    "today_stars": 11164,
     "top_language": "Python",
-    "last_updated": "2026-12-25T15:25:29Z"
+    "last_updated": "2026-12-25T20:57:53Z"
   },
   "demo": true,
-  "retention_months": 24,
-  "shard_threshold_mb": 5.0,
+  "retention_months": 12,
+  "shard_threshold_mb": 5,
   "total_size_bytes": 952451
 }
