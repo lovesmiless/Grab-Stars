@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
-  "config_version": 1,
+  "config_version": 2,
   "meta": {
-    "name": "全栈开发者默认",
-    "description": "兼顾主流语言与全部领域的默认监控规则。"
+    "name": "自定义配置",
+    "description": "兼顾主流语言与全部领域的默认监控规则。",
+    "updated_at": "2026-12-25T16:00:32.833Z"
   },
   "fetch": {
     "rank_by": "stars",
@@ -21,92 +22,92 @@
       {
         "id": "llm_agent",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "rag_vector",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "multimodal_diffusion",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "inference_mlops",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "frontend_framework",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "backend_microservices",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "devops_cicd",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "database_storage",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "cli_terminal",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "testing_security",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "crawler_collection",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "data_visualization",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "knowledge_notes",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "media_audio_video",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "embedded_iot",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "mobile",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "game_engine",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       },
       {
         "id": "blockchain_web3",
         "enabled": true,
-        "weight": 1.0
+        "weight": 1
       }
     ],
     "include_forks": false,
@@ -130,7 +131,7 @@
     "keyword_boost_weight": 0
   },
   "storage": {
-    "shard_threshold_mb": 5.0,
-    "retention_months": 24
+    "shard_threshold_mb": 5,
+    "retention_months": 12
   }
 }
