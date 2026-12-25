@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "config_version": 1,
+  "meta": {
+    "name": "全栈开发者默认",
+    "description": "兼顾主流语言与全部领域的默认监控规则。"
+  },
+  "fetch": {
+    "rank_by": "stars",
+    "trending_period": "day",
+    "global_limit": 50,
+    "per_language_limit": 15,
+    "per_category_limit": 12,
+    "max_candidates": 600,
+    "max_pages": 6,
+    "created_within_days": 0,
+    "pushed_within_days": 0,
+    "language_mode": "all",
+    "languages": [],
+    "categories": [
+      {
+        "id": "llm_agent",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "rag_vector",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "multimodal_diffusion",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "inference_mlops",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "frontend_framework",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "backend_microservices",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "devops_cicd",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "database_storage",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "cli_terminal",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "testing_security",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "crawler_collection",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "data_visualization",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "knowledge_notes",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "media_audio_video",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "embedded_iot",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "mobile",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "game_engine",
+        "enabled": true,
+        "weight": 1.0
+      },
+      {
+        "id": "blockchain_web3",
+        "enabled": true,
+        "weight": 1.0
+      }
+    ],
+    "include_forks": false,
+    "include_archived": false,
+    "include_awesome": false,
+    "include_templates": false,
+    "min_stars": 500,
+    "min_forks": 0,
+    "min_today_stars": 0,
+    "require_description": true,
+    "keyword_blocklist": [
+      "interview",
+      "leetcode",
+      "roadmap",
+      "cheatsheet",
+      "awesome-"
+    ],
+    "keyword_blocklist_regex": [],
+    "keyword_allowlist": [],
+    "keyword_boost": [],
+    "keyword_boost_weight": 0
+  },
+  "storage": {
+    "shard_threshold_mb": 5.0,
+    "retention_months": 24
+  }
+}
