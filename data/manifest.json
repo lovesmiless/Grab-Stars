@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T23:10:19Z",
+  "updated_at": "2026-12-27T02:57:49Z",
   "config_version": 2,
   "ranking": {
     "rank_by": "stars",
@@ -46,7 +46,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "months": {
     "2026-12": {
@@ -79,11 +80,12 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
-      "project_count": 1440,
-      "last_updated": "2026-12-26T23:10:19Z",
-      "size_bytes": 710941
+      "project_count": 1490,
+      "last_updated": "2026-12-27T02:57:49Z",
+      "size_bytes": 735776
     },
     "2026-11": {
       "files": [
@@ -107,15 +109,15 @@
     }
   },
   "latest": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "month": "2026-12",
     "count": 50,
-    "today_stars": 10931,
+    "today_stars": 1153,
     "top_language": "TypeScript",
-    "last_updated": "2026-12-26T23:10:19Z"
+    "last_updated": "2026-12-27T02:57:49Z"
   },
   "demo": true,
   "retention_months": 12,
   "shard_threshold_mb": 5,
-  "total_size_bytes": 977329
+  "total_size_bytes": 1002164
 }
