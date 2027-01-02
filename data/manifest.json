@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T00:57:26Z",
+  "updated_at": "2027-01-02T10:56:03Z",
   "config_version": 2,
   "ranking": {
     "rank_by": "stars",
@@ -66,8 +66,8 @@
         "2027-01-02"
       ],
       "project_count": 100,
-      "last_updated": "2027-01-02T00:57:26Z",
-      "size_bytes": 49816
+      "last_updated": "2027-01-02T10:56:03Z",
+      "size_bytes": 49828
     },
     "2026-12": {
       "files": [
@@ -135,12 +135,12 @@
     "date": "2027-01-02",
     "month": "2027-01",
     "count": 50,
-    "today_stars": 2533,
+    "today_stars": 7734,
     "top_language": "TypeScript",
-    "last_updated": "2027-01-02T00:57:26Z"
+    "last_updated": "2027-01-02T10:56:03Z"
   },
   "demo": true,
   "retention_months": 12,
   "shard_threshold_mb": 5,
-  "total_size_bytes": 1151517
+  "total_size_bytes": 1151529
 }
